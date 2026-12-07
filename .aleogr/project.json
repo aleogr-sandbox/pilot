@@ -24,5 +24,5 @@
     { "name": "status", "stack": "go", "path": "status", "version": "1.27", "address": "project" }
   ],
   "cloud": { "provider": "gcp", "region": "us-central1", "root": "tst" },
-  "environments": { "dev": { "tenants": ["acme"] } }
+  "environments": { "dev": { "tenants": ["acme"] }, "hom": { "tenants": ["acme"] } }
 }
