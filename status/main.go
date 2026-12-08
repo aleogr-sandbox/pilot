@@ -1,4 +1,4 @@
-// Command status is an HTTP server. GET / answers "status: ok", followed by
+// Command status is a small HTTP server. GET / answers "status: ok", followed by
 // the tenant the request is for when its host names one, and GET /healthz
 // answers "ok". It listens on the port in PORT, 8080 by default.
 package main
